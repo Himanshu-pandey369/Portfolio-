@@ -94,11 +94,10 @@ export function HeroBackdrop() {
   const canInteractRef = useRef(false);
 
   useEffect(() => {
-    const hoverQuery = window.matchMedia('(hover: hover) and (pointer: fine)');
     const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     const syncCapability = () => {
-      canInteractRef.current = hoverQuery.matches && !motionQuery.matches;
+      canInteractRef.current = !motionQuery.matches;
       if (!canInteractRef.current) {
         for (const el of strokeRefs.current) {
           if (el) el.style.transform = '';
@@ -107,11 +106,9 @@ export function HeroBackdrop() {
     };
 
     syncCapability();
-    hoverQuery.addEventListener('change', syncCapability);
     motionQuery.addEventListener('change', syncCapability);
 
     return () => {
-      hoverQuery.removeEventListener('change', syncCapability);
       motionQuery.removeEventListener('change', syncCapability);
       if (rafRef.current !== null) {
         cancelAnimationFrame(rafRef.current);
@@ -216,7 +213,11 @@ export function HeroBackdrop() {
         {/* Sweeping rainbow arch of dense, parallel long capsule strokes */}
         <g
           className="pointer-events-auto"
+          style={{ touchAction: 'pan-y' }}
+          onPointerDown={handlePointerMove}
           onPointerMove={handlePointerMove}
+          onPointerUp={resetStrokes}
+          onPointerCancel={resetStrokes}
           onPointerLeave={resetStrokes}
         >
           {/* Transparent elliptical hit zone matching the rainbow arch */}

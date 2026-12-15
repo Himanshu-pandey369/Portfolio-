@@ -341,7 +341,9 @@ export const projects: Project[] = [
       'google-genai',
       'python-dotenv',
     ],
-    links: {},
+    links: {
+      github: 'https://github.com/Himanshu-pandey369/Jarvis---AI-voice-assistance.git',
+    },
   },
   {
     slug: 'cicd-practice',
@@ -352,7 +354,7 @@ export const projects: Project[] = [
     hasCaseStudyRoute: false,
     stack: ['Express', 'Node.js 20', 'GitHub Actions', 'Docker Hub'],
     links: {
-      github: 'https://github.com/himanxu123/cicdpractice',
+      github: 'https://github.com/Himanshu-pandey369/CI-CD-Testing.git',
     },
   },
 ];

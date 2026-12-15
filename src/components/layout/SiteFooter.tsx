@@ -125,6 +125,8 @@ export function SiteFooter() {
               <div className="flex flex-wrap items-center gap-3">
                 <a
                   href={profileConfig.links.email}
+                  target="_blank"
+                  rel="noreferrer noopener"
                   className="inline-flex items-center gap-2 rounded-[6px] border border-[var(--footer-border)] bg-surface/80 px-3.5 py-2 font-mono text-xs font-medium text-[var(--footer-ink)] transition-colors hover:border-[var(--footer-ink)] hover:bg-surface"
                 >
                   <Mail className="h-3.5 w-3.5 text-terracotta" aria-hidden="true" />
@@ -188,8 +190,8 @@ export function SiteFooter() {
                   <li key={link.label}>
                     <a
                       href={link.href}
-                      target={link.kind === 'email' ? undefined : '_blank'}
-                      rel={link.kind === 'email' ? undefined : 'noreferrer noopener'}
+                      target="_blank"
+                      rel="noreferrer noopener"
                       className="inline-flex items-center gap-2 text-[var(--footer-ink-secondary)] transition-colors hover:text-[var(--footer-ink)]"
                     >
                       <SocialIcon kind={link.kind} />
@@ -205,8 +207,8 @@ export function SiteFooter() {
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    target={link.kind === 'email' ? undefined : '_blank'}
-                    rel={link.kind === 'email' ? undefined : 'noreferrer noopener'}
+                    target="_blank"
+                    rel="noreferrer noopener"
                     aria-label={link.label}
                     className="inline-flex h-9 w-9 items-center justify-center rounded-[6px] border border-[var(--footer-border)] bg-surface/65 text-[var(--footer-ink-secondary)] transition-colors hover:border-[var(--footer-ink)] hover:text-[var(--footer-ink)]"
                   >

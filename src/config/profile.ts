@@ -52,7 +52,7 @@ export const profileConfig: ProfileConfig = {
     github: 'https://github.com/Himanshu-pandey369',
     linkedin: 'https://www.linkedin.com/in/himanshu-pandey-62b052377/',
     leetcode: 'https://leetcode.com/u/Himanshu__369/',
-    email: 'mailto:hp1981388@gmail.com',
+    email: 'https://mail.google.com/mail/?view=cm&fs=1&to=hp1981388@gmail.com',
   },
   socialLinks: [
     {
@@ -72,7 +72,7 @@ export const profileConfig: ProfileConfig = {
     },
     {
       label: 'Email',
-      href: 'mailto:hp1981388@gmail.com',
+      href: 'https://mail.google.com/mail/?view=cm&fs=1&to=hp1981388@gmail.com',
       kind: 'email',
     },
   ],

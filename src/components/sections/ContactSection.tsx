@@ -30,6 +30,8 @@ export function ContactSection() {
               </p>
               <a
                 href={profileConfig.links.email}
+                target="_blank"
+                rel="noreferrer noopener"
                 className="inline-block font-display text-2xl font-bold text-ink underline decoration-terracotta decoration-2 underline-offset-4 transition-colors hover:text-terracotta sm:text-3xl break-all"
               >
                 {profileConfig.email}
@@ -37,7 +39,7 @@ export function ContactSection() {
             </div>
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
-              <ButtonLink href={profileConfig.links.email} variant="primary">
+              <ButtonLink href={profileConfig.links.email} external variant="primary">
                 <Mail className="h-4 w-4" />
                 <span>Send an email</span>
               </ButtonLink>
