@@ -36,7 +36,7 @@ export function ProfileAvatar({ className = '' }: ProfileAvatarProps) {
       draggable={false}
       style={{ objectPosition: avatar.objectPosition }}
       onError={() => setFailed(true)}
-      className={`h-auto w-auto select-none object-contain ${className}`}
+      className={`block w-auto select-none object-contain ${className}`}
     />
   );
 }

@@ -35,14 +35,14 @@ export function SiteFooter() {
   const footerRef = useRef<HTMLElement | null>(null);
   const { scrollYProgress } = useScroll({
     target: footerRef,
-    offset: ['start end', 'end end'],
+    offset: ['start end', 'start 28%'],
   });
   const smoothProgress = useSpring(scrollYProgress, {
-    stiffness: 70,
+    stiffness: 75,
     damping: 20,
     mass: 0.5,
   });
-  const peekY = useTransform(smoothProgress, [0.08, 0.92], ['-75%', '12%']);
+  const peekY = useTransform(smoothProgress, [0.05, 0.95], ['-75%', '16%']);
 
   return (
     <footer
@@ -56,7 +56,7 @@ export function SiteFooter() {
       >
         {/* Layer 1 (z-10): Pre-cropped upside-down avatar peeking down strictly behind the curved cap */}
         {!profileConfig.avatar.isPlaceholder && (
-          <div className="pointer-events-none absolute top-0 left-[19%] z-10 hidden -translate-x-1/2 sm:block">
+          <div className="pointer-events-none absolute top-0 left-[19%] z-10 -translate-x-1/2">
             <motion.img
               src="/images/himanshu-avatar-peek.png"
               alt=""
@@ -65,7 +65,7 @@ export function SiteFooter() {
               loading="lazy"
               decoding="async"
               style={{ y: peekY }}
-              className="block h-[112px] w-auto object-contain select-none will-change-transform sm:h-[136px] md:h-[158px]"
+              className="block h-[104px] w-auto object-contain select-none will-change-transform sm:h-[136px] md:h-[158px]"
             />
           </div>
         )}
@@ -104,7 +104,7 @@ export function SiteFooter() {
 
       <Container
         size="default"
-        className="relative z-10 pt-8 pb-12 sm:pt-12 sm:pb-16 md:pt-14 md:pb-20"
+        className="relative z-10 pt-14 pb-12 sm:pt-12 sm:pb-16 md:pt-14 md:pb-20"
       >
         <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-[1.45fr_0.85fr_0.9fr] md:gap-12 lg:gap-16">
           {/* Left column — Personal branding and contact */}

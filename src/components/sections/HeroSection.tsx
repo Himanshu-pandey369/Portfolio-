@@ -13,11 +13,11 @@ export function HeroSection() {
       className="relative overflow-x-clip bg-canvas pb-14 sm:pb-20"
     >
       {/* Upper illustrated landscape with layered clouds, rainbow arch, and standalone 3D avatar */}
-      <div className="relative h-[260px] w-full sm:h-[320px] md:h-[370px] lg:h-[410px]">
+      <div className="relative h-[240px] w-full sm:h-[320px] md:h-[370px] lg:h-[410px]">
         <HeroBackdrop />
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-[-14px] z-10 flex justify-end px-6 sm:bottom-[-24px] sm:pr-[10%] md:bottom-[-30px] md:pr-[13%] lg:pr-[15%]">
-          <ProfileAvatar className="h-[190px] max-w-none sm:h-[235px] md:h-[268px] lg:h-[296px]" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-[-12px] z-10 flex justify-end pr-6 sm:bottom-[-24px] sm:pr-[10%] md:bottom-[-30px] md:pr-[13%] lg:pr-[15%]">
+          <ProfileAvatar className="h-[175px] max-w-none sm:h-[235px] md:h-[268px] lg:h-[296px]" />
         </div>
       </div>
 

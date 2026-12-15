@@ -187,7 +187,7 @@ export function HeroBackdrop() {
         viewBox="0 0 1440 440"
         fill="none"
         preserveAspectRatio="xMidYMax slice"
-        className="block h-full w-full"
+        className="block h-full w-[155%] max-w-none -translate-x-[34%] sm:w-full sm:translate-x-0"
       >
         {/* Flat sky background */}
         <rect x="0" y="0" width="1440" height="440" fill="var(--hero-sky)" />
