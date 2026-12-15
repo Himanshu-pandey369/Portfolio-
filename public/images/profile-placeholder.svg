@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" role="img" aria-label="HP monogram placeholder">
+  <rect width="400" height="400" fill="#F1ECE3"/>
+  <!-- Subtle editorial drafting grid -->
+  <path d="M80 0V400M160 0V400M240 0V400M320 0V400M0 80H400M0 160H400M0 240H400M0 320H400" stroke="#DFD8CC" stroke-width="1"/>
+  <!-- Inner frame -->
+  <rect x="28" y="28" width="344" height="344" rx="6" stroke="#1C1917" stroke-width="1.5" stroke-dasharray="6 6" stroke-opacity="0.28"/>
+  <!-- Decorative terracotta mark -->
+  <circle cx="318" cy="86" r="14" fill="#D95D39" fill-opacity="0.9"/>
+  <path d="M72 316C110 296 150 292 188 302" stroke="#2A6F68" stroke-width="3" stroke-linecap="round"/>
+  <!-- HP Monogram -->
+  <text
+    x="200"
+    y="214"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="#1C1917"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="140"
+    font-weight="700"
+    letter-spacing="-6"
+  >HP</text>
+  <!-- Subtle caption -->
+  <text
+    x="200"
+    y="344"
+    text-anchor="middle"
+    fill="#57534E"
+    font-family="'JetBrains Mono', ui-monospace, monospace"
+    font-size="13"
+    letter-spacing="2"
+  >PHOTO PLACEHOLDER</text>
+</svg>

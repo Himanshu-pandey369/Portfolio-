@@ -1,0 +1,128 @@
+/* Ink, Paper & Terracotta — Design Tokens */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-canvas: #faf7f2;
+  --bg-surface: #ffffff;
+  --bg-muted: #f1ece3;
+  --bg-subtle: #e7e0d4;
+
+  /* Ink */
+  --text-primary: #1c1917;
+  --text-secondary: #57534e;
+  --text-tertiary: #78716c;
+
+  /* Borders & Rules */
+  --border: #dfd8cc;
+  --border-strong: #c7beb0;
+  --border-ink: #1c1917;
+
+  /* Accents */
+  --accent-primary: #d95d39;
+  --accent-primary-hover: #be4c2c;
+  --accent-secondary: #2a6f68;
+  --accent-secondary-hover: #215953;
+  --accent-sun: #e3a82b;
+
+  /* Tactile offset shadows */
+  --shadow-offset: #1c1917;
+  --shadow-soft: 0 2px 10px rgba(28, 25, 23, 0.06);
+
+  /* Typography */
+  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans Variable', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii (modest, editorial) */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+
+  /* Hero Illustrated Landscape (Light: flat sky, layered pale-blue clouds, warm paper foreground) */
+  --hero-sky: #dceeff;
+  --hero-cloud-back: #c9e3fc;
+  --hero-cloud-mid: #b3d6f7;
+  --hero-cloud-far-left: #a6cdf3;
+  --hero-hill-1: #bdddf9;
+  --hero-hill-2: #d1e7fc;
+  --hero-hill-3: #e7f3fe;
+  --hero-hill-4: #faf7f2;
+  --hero-stroke-1: #1d4ed8; /* blue (outer) */
+  --hero-stroke-2: #2563eb; /* royal blue */
+  --hero-stroke-3: #4f46e5; /* indigo */
+  --hero-stroke-4: #6d28d9; /* violet */
+  --hero-stroke-5: #9333ea; /* purple */
+  --hero-stroke-6: #c026d3; /* magenta */
+  --hero-stroke-7: #db2777; /* pink */
+  --hero-stroke-8: #ec4899; /* bright pink (inner) */
+
+  /* Illustrated Cloud Footer (Light) */
+  --footer-bg: #90cfef;
+  --footer-cloud-back: #b4e0f6;
+  --footer-cloud-bottom: #7cc3e8;
+  --footer-ink: #122133;
+  --footer-ink-secondary: #213752;
+  --footer-ink-muted: #2c4767;
+  --footer-border: rgba(18, 33, 51, 0.16);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-canvas: #12151c;
+  --bg-surface: #1a1f2b;
+  --bg-muted: #232a38;
+  --bg-subtle: #2b3446;
+
+  /* Ink */
+  --text-primary: #f3efe6;
+  --text-secondary: #a8b0bf;
+  --text-tertiary: #848d9e;
+
+  /* Borders & Rules */
+  --border: #2e3749;
+  --border-strong: #3f4b63;
+  --border-ink: #f3efe6;
+
+  /* Accents */
+  --accent-primary: #f07c56;
+  --accent-primary-hover: #f59474;
+  --accent-secondary: #52b2a7;
+  --accent-secondary-hover: #6fc4ba;
+  --accent-sun: #f0c05a;
+
+  /* Tactile offset shadows */
+  --shadow-offset: #080a0e;
+  --shadow-soft: 0 2px 12px rgba(0, 0, 0, 0.3);
+
+  /* Hero Illustrated Landscape (Dark: midnight navy sky & layered dark-blue clouds) */
+  --hero-sky: #0c121e;
+  --hero-cloud-back: #162238;
+  --hero-cloud-mid: #1d2e4c;
+  --hero-cloud-far-left: #213659;
+  --hero-hill-1: #1b2c47;
+  --hero-hill-2: #162238;
+  --hero-hill-3: #121b2d;
+  --hero-hill-4: #12151c;
+  --hero-stroke-1: #38bdf8; /* sky blue (outer) */
+  --hero-stroke-2: #3b82f6; /* blue */
+  --hero-stroke-3: #6366f1; /* indigo */
+  --hero-stroke-4: #8b5cf6; /* violet */
+  --hero-stroke-5: #a855f7; /* purple */
+  --hero-stroke-6: #d946ef; /* fuchsia */
+  --hero-stroke-7: #ec4899; /* pink */
+  --hero-stroke-8: #f43f8e; /* hot pink (inner) */
+
+  /* Illustrated Cloud Footer (Dark) */
+  --footer-bg: #0d1526;
+  --footer-cloud-back: #132038;
+  --footer-cloud-bottom: #172744;
+  --footer-ink: #f3efe6;
+  --footer-ink-secondary: #a8b0bf;
+  --footer-ink-muted: #848d9e;
+  --footer-border: rgba(243, 239, 230, 0.12);
+}

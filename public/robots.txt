@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After deploying to your live domain (or setting VITE_SITE_URL at build time),
+# add: Sitemap: https://<your-production-domain>/sitemap.xml
